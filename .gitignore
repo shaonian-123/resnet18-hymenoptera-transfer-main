@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Dataset images (large binary files)
+data/hymenoptera_data/
+
+# Output artifacts (checkpoints, figures, logs, reports)
+outputs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.tar.gz
+*.zip
+get-pip.py

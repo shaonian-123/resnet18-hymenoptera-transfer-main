@@ -1,0 +1,11 @@
+experiment: transfer
+model: resnet18_pretrained
+freeze_backbone: true
+replace_fc_out_features: 2
+input_size: 224
+batch_size: 16
+epochs: 10
+optimizer: adam
+learning_rate: 0.001
+loss: cross_entropy
+seed: 42
